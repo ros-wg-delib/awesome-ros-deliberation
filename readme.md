@@ -30,6 +30,7 @@ For an introduction to robot deliberation, refer to [Ingrand and Ghallab (2017)]
 - [PlanSys2](https://github.com/PlanSys2/ros2_planning_system) - PDDL planning and execution framework, using C++ and behavior trees.
 - [SkiROS2](https://github.com/RVMI/skiros2) - Skill-based platform with behavior trees, PDDL task-planning and knowledge integration.
 - [UP4ROS2](https://github.com/aiplan4eu/UP4ROS2) - ROS 2 wrapper for the [AIPlan4EU Unified Planning library](https://github.com/aiplan4eu/unified-planning).
+- [Unitree App Bridge SDK](https://github.com/guma-robots/unitree-app-bridge-sdk) - Zero-dependency normalized robot state bridge, fail-closed task command orchestrator (read-only, thermal/battery/staleness interlocks, unconditional E-stop/damping bypass), and offline session replay auditor.
 
 ### Behavior Abstractions
 
